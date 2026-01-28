@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Jewelry.css">
+    <script src="./Jewelry.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Entry Screen -->
+    <div id="startScreen" class="screen active">
+        <h1>Find Your Perfect Jewelry</h1>
+        <p>Takes less than 60 seconds</p>
+        <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quizScreen" class="screen">
+        <div class="progress">
+            <span id="progressText"></span>
+        </div>
+        <h2 id="question"></h2>
+        <div id="options" class="options"></div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="screen">
+        <h2>Finding your perfect match…</h2>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="resultScreen" class="screen">
+        <h1>Your Recommendations</h1>
+        <div id="results" class="results"></div>
+        <button onclick="restartQuiz()">Retake Quiz</button>
+    </div>
+    </div>
+</body>
+</html>

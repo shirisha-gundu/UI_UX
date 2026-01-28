@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f6f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 420px;
+    margin: auto;
+    padding: 20px;
+}
+
+.screen {
+    display: none;
+    text-align: center;
+}
+
+.screen.active {
+    display: block;
+}
+
+h1, h2 {
+    color: #2c2c2c;
+}
+
+p {
+    color: #555;
+}
+
+button {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.options button {
+    background: #fff;
+    color: #000;
+    border: 1px solid #ddd;
+    margin: 10px 0;
+}
+
+.options button:hover {
+    background: #000;
+    color: #fff;
+}
+
+.progress {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.results {
+    text-align: left;
+}
+
+.card {
+    background: #fff;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 6px;
+}
+
+.card h3 {
+    margin: 5px 0;
+}
